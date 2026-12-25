@@ -1,1 +1,13 @@
-
+[
+  {
+    "id": "d9851a50-b6a9-49e0-9212-0785bcc69d95",
+    "label": "test",
+    "prefix": "nano_pro_271c4",
+    "hash": "b67ab0c56a07fd5ed0dc1fc9f2ad73a7303d9ffe38b2cf103d1091c0d9517dac",
+    "plan": "pro",
+    "createdAt": "2026-12-25T13:39:35.846Z",
+    "revokedAt": null,
+    "windowStart": 1798205975846,
+    "used": 1
+  }
+]

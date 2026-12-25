@@ -1,1 +1,1 @@
-
+Upload this project to GitHub, then run Actions > Build APK > Run workflow. Download the APK from workflow artifacts.

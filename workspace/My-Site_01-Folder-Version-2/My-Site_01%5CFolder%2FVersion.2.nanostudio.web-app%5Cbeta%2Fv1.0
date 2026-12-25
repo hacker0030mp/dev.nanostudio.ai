@@ -1,0 +1,12 @@
+{
+  "format": "NanoStudioWebsite",
+  "version": 1,
+  "displayFilename": "My-Site_01\\Folder/Version.2.nanostudio.web-app\\beta/v1.0",
+  "originalName": "My-Site_01\\Folder/Version.2",
+  "customExtension": "web-app\\beta/v1.0",
+  "physicalDescriptor": "My-Site_01%5CFolder%2FVersion.2.nanostudio.web-app%5Cbeta%2Fv1.0",
+  "entry": "index.html",
+  "buildTarget": "static-website",
+  "createdAt": "2026-12-25T13:59:15.224Z",
+  "note": "ชื่อและนามสกุลแบบกำหนดเองเป็นชื่อโปรเจกต์ของ Nano Studio; ไฟล์เว็บที่นำไปเผยแพร่จริงยังใช้ index.html, style.css และ app.js"
+}
